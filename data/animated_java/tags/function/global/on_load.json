@@ -1,1 +1,4 @@
-{"values":["dyingworldani:rewind_clock/on_load"]}
+{
+	"replace": false,
+	"values": ["dyingworldani:rewind_clock/on_load"]
+}
