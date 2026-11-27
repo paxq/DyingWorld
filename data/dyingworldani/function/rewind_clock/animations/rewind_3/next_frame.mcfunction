@@ -4,7 +4,7 @@ execute unless entity @s[type=minecraft:item_display,tag=dyingworldani.rewind_cl
 execute store result storage animated_java:temp args.id int 1 run scoreboard players get @s aj.id
 # Data Manager: Read
 function animated_java:global/data_manager/read with storage animated_java:temp args
-execute if score @s dyingworldani.rewind_clock.rewind_3.frame matches 39.. run scoreboard players set @s dyingworldani.rewind_clock.rewind_3.frame 1
+execute if score @s dyingworldani.rewind_clock.rewind_3.frame matches 41.. run scoreboard players set @s dyingworldani.rewind_clock.rewind_3.frame 1
 data remove storage animated_java:temp args
 execute store result storage animated_java:temp args.frame int 1 run scoreboard players get @s dyingworldani.rewind_clock.rewind_3.frame
 execute at @s run function dyingworldani:rewind_clock/animations/rewind_3/zzz/apply_frame with storage animated_java:temp args

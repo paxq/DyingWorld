@@ -6,5 +6,5 @@ execute if score @s aj.tween_duration matches ..0 if entity @s[tag=aj.pause_afte
 data remove storage animated_java:temp args
 execute store result storage animated_java:temp args.frame int 1 run scoreboard players get @s dyingworldani.rewind_clock.rewind_3.frame
 function dyingworldani:rewind_clock/animations/rewind_3/zzz/apply_frame with storage animated_java:temp args
-execute if score @s dyingworldani.rewind_clock.rewind_3.frame matches 38.. run return run function dyingworldani:rewind_clock/animations/rewind_3/pause
+execute if score @s dyingworldani.rewind_clock.rewind_3.frame matches 40.. run return run function dyingworldani:rewind_clock/animations/rewind_3/pause
 scoreboard players add @s dyingworldani.rewind_clock.rewind_3.frame 1

@@ -3,3 +3,4 @@ $data merge entity $(face) {transformation: [-1f,0f,0f,-0.125f,0f,1f,0f,0.375f,0
 $data merge entity $(hour_hand) {transformation: [-1f,0f,0f,0f,0f,1f,0f,0.5625f,0f,0f,-1f,0.0625f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(minute_hand) {transformation: [-1f,0f,0f,0f,0f,1f,0f,0.5625f,0f,0f,-1f,0.0625f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(body) {transformation: [-1f,0f,0f,0f,0f,1f,0f,0.1406f,0f,0f,-1f,0.0313f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+execute unless entity @s[tag=aj.transforms_only] run function dyingworldani:rewind_clock/animations/rewind_2/zzz/frame_effects/0
