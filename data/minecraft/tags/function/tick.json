@@ -1,4 +1,4 @@
 {
 	"replace": false,
-	"values": ["dyingworld:tick"]
+	"values": ["animated_java:global/data_manager/on_tick", "dyingworld:tick", "animated_java:global/on_tick"]
 }

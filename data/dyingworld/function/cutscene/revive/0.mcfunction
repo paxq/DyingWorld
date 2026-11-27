@@ -1,6 +1,5 @@
 # TODO: Make animation
 
-# Example animation line: execute if score @s cutscene_tick matches 1 run title @s title ""
 execute if score @s cutscene_tick matches 0 run execute at @s run playsound minecraft:block.bell.use master @s ~ ~ ~ 2.0
 execute if score @s cutscene_tick matches 0 run say start!
 execute if score @s cutscene_tick matches 20 run say middle!
