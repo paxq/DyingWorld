@@ -26,3 +26,16 @@ $data modify storage dyingworld:data temp.snapshot set from storage dyingworld:d
 $data modify storage dyingworld:data players[{UUID:$(UUID)}].snapshots set value []
 $data modify storage dyingworld:data players[{UUID:$(UUID)}].snapshots append from storage dyingworld:data temp.snapshot
 data remove storage dyingworld:data temp.snapshot
+
+# Update health
+execute store result storage dyingworld:macro result int 1 run compute entity @s float dyingworld:fibonacci
+execute store result storage dyingworld:macro input int 1 run data get storage dyingworld:macro result
+execute store result storage dyingworld:macro result int 1 run compute entity @s float dyingworld:sub_max_health
+function dyingworld:mechanics/life/update_health with storage dyingworld:macro
+# Allow player to die permanently
+execute store result score #temp global run attribute @s minecraft:max_health get
+execute if score #temp global matches ..1 run scoreboard players set @s can_revive -1
+
+tellraw @s[scores={can_revive=1}] [{"color":"gray","text":"\nRewinding time takes a toll."},{"bold":true,"color":"red","text":"\nYour maximum health has been reduced.\n"}]
+tellraw @s[scores={can_revive=-1}] [{"color":"gray","text":"\nThe clock shatters."},{"bold":true,"color":"red","text":"\nYou are no longer able to rewind time.\n"}]
+execute at @s run playsound minecraft:item.totem.use master @s ~ ~ ~ 0.3

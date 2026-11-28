@@ -28,11 +28,12 @@ execute as @a run execute unless score @s can_revive matches -1 run scoreboard p
 # Timeline:
 # Day 1: Everyone is split up into groups of 2 and must find their way to 0, 0 without f3
 # Day 2: No difference, just extra time to group up
-# Day 3: Nether unlocks, mistwraiths start appearing
-# Day 4: (need some event)
-# Day 5: Wither fight
-# Day 6: (need some event)
-# Day 7: Fight the apocolapse
+# Day 3: Nether unlocks
+# Day 4: Level 3 Raid
+# Day 5: Ominous Trial Chamber
+# Day 6: End fight
+# Day 7: Withers
+# Day 8: Apocolypse
 
 # Effects / Custom Texture Ideas:
 # WB is a wall of smoke / fog, slowly creeping closer

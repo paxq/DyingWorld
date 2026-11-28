@@ -9,8 +9,10 @@ scoreboard players set * can_revive 1
 scoreboard players reset * revive_countdown
 scoreboard players reset * cutscene_tick
 scoreboard players reset * cutscene_wait
-scoreboard players reset * in_cutscene
+scoreboard players set * in_cutscene 0
 
 schedule clear dyingworld:session/timer
 
 # TODO: Clear snapshot storage
+data remove storage dyingworld:data players
+data remove storage dyingworld:macro cutscene
