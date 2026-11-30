@@ -1,0 +1,1 @@
+function dyingworld:session/render_status with storage dyingworld:macro session

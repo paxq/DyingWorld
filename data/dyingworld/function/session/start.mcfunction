@@ -1,6 +1,7 @@
-# Initialize Session
-scoreboard players set #session_active global 1
+# Start Session
 scoreboard players add #session_count global 1
+
+bossbar set minecraft:session_status visible false
 
 # Start timer
 function dyingworld:session/timer

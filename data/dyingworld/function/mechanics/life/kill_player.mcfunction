@@ -1,2 +1,1 @@
-kick @s "You should have been more careful."
-# say ban
+# ban @s "You should have been more careful."
