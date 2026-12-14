@@ -1,3 +1,6 @@
+execute as @a unless score @s death_count matches -2147483648..2147483647 run scoreboard players set @s death_count 0
+execute as @a unless score @s revives matches -2147483648..2147483647 run scoreboard players set @s revives 0
+
 # Process Deaths
 execute as @a unless score @s death_count = @s revives run function dyingworld:mechanics/life/process_death
 
