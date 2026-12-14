@@ -13,3 +13,5 @@ execute store result storage dyingworld:macro session.countdown int 1 run scoreb
 data modify storage dyingworld:macro session.status set value "Starting"
 
 function dyingworld:session/render_status with storage dyingworld:macro session
+
+function dyingworld:session/session_settings

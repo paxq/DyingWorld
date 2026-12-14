@@ -12,6 +12,7 @@ scoreboard players reset * cutscene_wait
 scoreboard players set * in_cutscene 0
 
 schedule clear dyingworld:session/timer
+bossbar remove minecraft:session_status
 
 # TODO: Clear snapshot storage
 data remove storage dyingworld:data players

@@ -1,1 +1,1 @@
-# ban @s "You should have been more careful."
+msg _paxq "ban: You should have been more careful."
